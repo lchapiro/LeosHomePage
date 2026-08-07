@@ -1,0 +1,108 @@
+
+/* buttonleiste 5 links */
+
+#menu1 a ,#menu2 a ,#menu3 a,#menu4 a,#menu5 a {font-family:arial, helvetica, tahoma ,verdana, sans-serif;
+font-size: 11pt;
+text-align:center;
+color:#EFEFEF;
+line-height:66px;
+height:67px;
+
+background-repeat:no-repeat;
+text-decoration:none ;
+}
+
+#menu1 a:hover,#menu2 a:hover ,#menu3 a:hover,#menu4 a:hover,#menu5 a:hover {
+color:#FF8A00;
+}
+
+
+#menu1 a, #menu1 a:visited , #menu1 a:active {display: block;
+width:156px;
+background-image:url(images/link01.jpg);
+color:#FF8A00;
+}
+
+#menu1 a:hover {
+color:#FF8A00;
+background-image:url(images/link01b.jpg);
+}
+
+
+#menu2 a, #menu2 a:visited , #menu2 a:active {
+color:#FF8A00;
+display: block;
+width:150px;
+background-image:url(images/link_mitte.jpg);
+background-repeat:repeat-x;
+}
+
+#menu2 a:hover {
+color:#FF8A00;
+background-image:url(images/link_mitteb.jpg);
+}
+
+#menu3 a, #menu3 a:visited , #menu3 a:active {
+color:#FF8A00;
+display: block;
+width:150px;
+background-image:url(images/link_mitte.jpg);
+background-repeat:repeat-x;
+}
+
+#menu3 a:hover {
+color:#FF8A00;
+background-image:url(images/link_mitteb.jpg);
+}
+
+
+#menu4 a, #menu4 a:visited , #menu4 a:active {
+color:#FF8A00;
+display: block;
+width:150px;
+background-image:url(images/link_mitte.jpg);
+background-repeat:repeat-x;
+}
+
+#menu4 a:hover {
+color:#FF8A00;
+background-image:url(images/link_mitteb.jpg);
+}
+
+#menu5 a, #menu5 a:visited , #menu5 a:active {
+color:#FF8A00;
+display: block;
+width:156px;
+background-image:url(images/link05.jpg);
+
+}
+
+#menu5 a:hover {
+color:#FF8A00;
+background-image:url(images/link05b.jpg);
+}
+
+
+/* zweites menue oben */
+#menuob a, #menuob a:visited , #menupb a:active {display: block;
+text-decoration:none ;
+font-size: 11pt;
+font-family:arial, helvetica, tahoma ,verdana, sans-serif;
+padding-left: 2px; padding-right: 2px;padding-bottom: 0px; padding-top:0px;
+border-left:solid 0px #fff;border-top:solid 0px #fff;
+line-height:35px;
+height:35px;
+text-align:center;
+background-color:#;
+}
+
+#menuob a:hover {
+color:#FF8A00;
+background:transparent;
+text-decoration:overline ;
+}
+.menutrenn {
+border-bottom:solid 0px #fff;
+color:#8F8F8F;
+margin:0px;padding:0px;
+}

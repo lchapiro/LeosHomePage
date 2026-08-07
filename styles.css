@@ -1,0 +1,679 @@
+	body {
+		font-family: Arial, sans-serif;
+		color: #FF8A00;
+		background-color: #111;
+		margin: 0;
+		padding: 40px 20px;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+	}
+
+	.back-link img {
+		width: 75px;
+		height: 75px;
+		margin-bottom: 30px;
+		border: none;
+	}
+	
+	 section {
+		margin-bottom: 60px;
+		border-bottom: 1px dashed #FF8A00;
+		padding-bottom: 40px;
+	}
+
+	section:last-of-type {
+		border-bottom: none;
+	}
+
+	main {
+		max-width: 900px;
+		width: 100%;
+		text-align: center;
+	}
+
+	h1 {
+		font-size: 2rem;
+		margin-bottom: 25px;
+		font-weight: normal;
+	}
+
+	h2 {
+		font-size: 1.5rem;
+		margin-top: 40px;
+		margin-bottom: 20px;
+		text-align: left;
+		border-bottom: 1px solid #FF8A00;
+		padding-bottom: 5px;
+	}
+
+	.report-text {
+		text-align: left;
+		line-height: 1.6;
+		font-size: 1.1rem;
+		color: #fff; /* Bessere Lesbarkeit für Fließtext */
+		margin-bottom: 30px;
+	}
+
+	.quote-block {
+		background-color: #222;
+		border-left: 4px solid #FF8A00;
+		padding: 15px;
+		margin: 20px 0;
+		text-align: left;
+		font-style: italic;
+		color: #ccc;
+	}
+
+	/* Flexibles Bildersystem */
+	.gallery {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+		gap: 20px;
+		margin-bottom: 30px;
+		justify-items: center;
+		align-items: center;
+	}
+
+	.gallery a {
+		display: block;
+		width: 100%;
+	}
+
+	.gallery img {
+		width: 100%;
+		max-width: 280px;
+		height: auto;
+		object-fit: cover;
+		border-radius: 4px;
+		transition: transform 0.2s;
+	}
+
+	/* Sonderregel für das Querformat-Bild bei Oman */
+	.gallery img.landscape {
+		max-width: 400px;
+	}
+
+	.gallery img:hover {
+		transform: scale(1.03);
+	}
+	
+	.media-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+		gap: 20px;
+		justify-items: center;
+		align-items: center;
+		margin-top: 20px;
+	}
+
+	.media-grid a {
+		display: block;
+		width: 100%;
+		text-align: center;
+	}
+
+	.media-grid img {
+		width: 100%;
+		max-width: 280px;
+		height: auto;
+		border-radius: 6px;
+		transition: transform 0.2s;
+	}
+
+	.media-grid img:hover {
+		transform: scale(1.03);
+	}
+
+	/* Skalierbare Videos im 16:9 Format */
+	.video-container {
+		position: relative;
+		width: 100%;
+		max-width: 560px;
+		padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+		height: 0;
+		overflow: hidden;
+		border-radius: 6px;
+		margin: 10px auto;
+	}
+
+	.video-container iframe {
+		position: absolute;
+		top: 0;
+		left: 0;
+		width: 100%;
+		height: 100%;
+		border: 0;
+	}
+
+	footer {
+		margin-top: 50px;
+	}
+
+	footer a {
+		color: #FF8A00;
+		text-decoration: none;
+	}
+
+	footer a:hover {
+		text-decoration: underline;
+	}
+	
+	/* Zusätzliche Optimierungen für die Portugal-Seite */
+.travel-section {
+    margin-bottom: 60px;
+    width: 100%;
+}
+
+.travel-section h1 {
+    color: #FF8A00;
+    border-bottom: 1px solid #FF8A00;
+    padding-bottom: 10px;
+}
+
+.report-text a {
+    color: #FF8A00;
+    text-decoration: none;
+}
+
+.report-text a:hover {
+    text-decoration: underline;
+}
+
+/* Flexibles Bilder-Raster (3 Spalten auf PC, wechselt automatisch auf kleineren Bildschirmen) */
+.image-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.image-grid a {
+    display: block;
+    overflow: hidden;
+    border-radius: 4px;
+    transition: transform 0.2s ease;
+}
+
+.image-grid a:hover {
+    transform: scale(1.03);
+}
+
+.image-grid img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; /* Schneidet Bilder sauber zu, damit alle die gleiche Höhe haben */
+    border: none;
+    display: block;
+}
+
+/* Option für Hochkant-Bilder, falls gewünscht */
+.image-grid a.vertical img {
+    object-position: center center;
+}
+
+footer {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #222;
+    width: 100%;
+}
+
+.footer-link {
+    color: #ccc;
+    text-decoration: none;
+}
+
+.footer-link:hover {
+    color: #FF8A00;
+}
+
+/* Layout für die beiden großen Intro-Bilder */
+.intro-grid {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+.intro-grid a {
+    display: block;
+    max-width: 100%;
+}
+
+.intro-grid img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+/* Flexibles 4-Spalten-Raster für die Reise-Galerien */
+.image-grid.four-columns {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+/* Layout für Zweier-Bilderreihen (Pattaya, DaNang, etc.) */
+.image-grid.rows-of-two {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    max-width: 800px;
+    margin: 25px auto 0 auto;
+}
+
+/* Spezielles Drei-Spalten-Layout für Japan (Bild - Video - Bild) */
+.media-mixed-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 20px;
+    align-items: center;
+    margin-top: 25px;
+}
+
+/* Macht eingebettete iFrames (YouTube) komplett flexibel */
+.video-container {
+    position: relative;
+    padding-bottom: 56.25%; /* 16:9 Seitenverhältnis */
+    height: 0;
+    overflow: hidden;
+    border-radius: 4px;
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* Smartphone-Optimierung für das gemischte Raster */
+@media (max-width: 768px) {
+    .media-mixed-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Layout für die 3er-Intro-Bildergruppe oben */
+.intro-grid-triple {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    max-width: 850px;
+    margin: 0 auto 30px auto;
+}
+
+.intro-grid-triple img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+/* Flexibles 3-Spalten-Raster für die Destinationsgalerien */
+.image-grid.three-columns {
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    max-width: 850px;
+    margin: 20px auto 40px auto;
+}
+
+/* Spezielles Raster für die Mauritius-Medien */
+.mauritius-media-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.mauritius-media-grid a {
+    display: block;
+    overflow: hidden;
+    border-radius: 4px;
+}
+
+.mauritius-media-grid img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Erhöhte Flexibilität für die beiden echten Hochkant-Bilder */
+.mauritius-media-grid a.vertical img {
+    height: 100%;
+    min-height: 250px;
+    max-height: 450px;
+}
+
+/* Zentrierung und maximale Textbreite */
+.content-wrapper {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+    color: #FF8A00; /* Behält deine orangefarbene Textfarbe bei */
+}
+
+.travel-section {
+    margin-bottom: 60px;
+}
+
+.report-text {
+    word-wrap: break-word;
+    line-height: 1.6;
+    font-size: 1.1rem;
+}
+
+/* Flexibles Grid für Marsa Alam (Bild - Video - Bild) */
+.media-mixed-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+/* Responsiver Video-Container für YouTube */
+.video-container {
+    flex: 1 1 600px;
+    position: relative;
+    padding-bottom: 33.75%; /* 16:9 Seitenverhältnis */
+    height: 0;
+    overflow: hidden;
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* Galerie-Grid für Soma Bay Bilder */
+.image-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.img-link img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: 0;
+    transition: transform 0.2s ease;
+}
+
+.img-link img:hover {
+    transform: scale(1.02); /* Kleiner, moderner Hover-Effekt */
+}
+
+.page-footer {
+    text-align: center;
+    padding: 40px 0;
+}
+
+/* Grundfarben und Text-Zentrierung */
+.content-wrapper {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    color: #FF8A00;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.travel-section {
+    margin-bottom: 60px;
+}
+
+.travel-section h1, .travel-section h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.report-text {
+    word-wrap: break-word;
+    line-height: 1.6;
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}
+
+/* Flexibles Grid: Standardmäßig 3 Spalten auf großen Bildschirmen */
+.image-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    align-items: center;
+    justify-items: center;
+}
+
+.img-link img {
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    display: block;
+    border: 0;
+    transition: transform 0.2s ease;
+}
+
+.img-link img:hover {
+    transform: scale(1.03);
+}
+
+/* Responsive Anpassung für Tablets und Smartphones */
+@media (max-width: 768px) {
+    .image-gallery-grid {
+        grid-template-columns: repeat(2, 1fr); /* 2 Spalten auf Tablets */
+    }
+}
+
+@media (max-width: 480px) {
+    .image-gallery-grid {
+        grid-template-columns: 1fr; /* 1 Spalte auf Handys */
+    }
+}
+
+.page-footer {
+    text-align: center;
+    padding: 40px 0;
+}
+
+/* Container und Hauptfarbe */
+.content-wrapper {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    color: #FF8A00; /* Behält dein Orange bei */
+}
+
+.text-center {
+    text-align: center;
+}
+
+.travel-section {
+    margin-bottom: 60px;
+}
+
+.travel-section h1 {
+    font-size: 2.2rem;
+    margin-bottom: 40px;
+}
+
+/* Layout für die Textabschnitte */
+.location-block {
+    max-width: 800px;
+    margin: 0 auto 40px auto;
+}
+
+.location-heading {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.location-heading h2 {
+    font-size: 1.4rem;
+    margin: 0;
+}
+
+.logo-link {
+    display: inline-block;
+}
+
+.logo-small {
+    display: block;
+    height: auto;
+    border: 0;
+}
+
+/* Spezifische Maße der kleinen Logos aus dem Original */
+img[src*="kiew_008.png"] { width: 50px; }
+img[src*="kiew_009.png"] { width: 80px; }
+
+.report-text {
+    word-wrap: break-word;
+    line-height: 1.6;
+    font-size: 1.1rem;
+    text-align: left;
+}
+
+/* Flexibles 3-Spalten-Grid für die Galerie */
+.three-columns {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    justify-items: center;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.img-link img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: 0;
+    transition: transform 0.2s ease;
+}
+
+.img-link img:hover {
+    transform: scale(1.03); /* Leichter Hover-Effekt */
+}
+
+/* Responsive Anpassungen für kleinere Bildschirme */
+@media (max-width: 850px) {
+    .three-columns {
+        grid-template-columns: repeat(2, 1fr); /* 2 Spalten auf Tablets */
+    }
+    .location-heading {
+        flex-wrap: wrap; /* Logo bricht auf Handys um, falls der Platz nicht reicht */
+    }
+}
+
+@media (max-width: 500px) {
+    .three-columns {
+        grid-template-columns: 1fr; /* 1 Spalte auf Smartphones */
+    }
+}
+
+.page-footer {
+    text-align: center;
+    padding: 40px 0;
+}
+
+/* Container und Hauptfarbe */
+.content-wrapper {
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 20px;
+    color: #FF8A00; /* Behält dein Orange bei */
+}
+
+.text-center {
+    text-align: center;
+}
+
+.travel-section {
+    margin-bottom: 60px;
+}
+
+.travel-section h1 {
+    font-size: 2.2rem;
+    margin-bottom: 40px;
+}
+
+/* Formatierung der Zwischenüberschriften und Texte */
+.location-block {
+    max-width: 800px;
+    margin: 0 auto 20px auto;
+    text-align: left;
+}
+
+.location-block.spacer-top {
+    margin-top: 50px;
+}
+
+.location-block h2 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.location-block h2 a {
+    color: #FF8A00;
+    text-decoration: underline;
+}
+
+.report-text {
+    word-wrap: break-word;
+    line-height: 1.6;
+    font-size: 1.1rem;
+}
+
+/* Flexibles 3-Spalten-Raster für die Bilder */
+.three-columns {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    justify-items: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.img-link img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: 0;
+    transition: transform 0.2s ease;
+}
+
+.img-link img:hover {
+    transform: scale(1.03); /* Dezenter Hover-Effekt */
+}
+
+/* Responsive Anpassungen für Mobilgeräte */
+@media (max-width: 850px) {
+    .three-columns {
+        grid-template-columns: repeat(2, 1fr); /* 2 Spalten auf Tablets */
+    }
+}
+
+@media (max-width: 500px) {
+    .three-columns {
+        grid-template-columns: 1fr; /* 1 Spalte auf Handys */
+    }
+}
+
+.page-footer {
+    text-align: center;
+    padding: 40px 0;
+}
+

@@ -1,0 +1,108 @@
+
+body
+{margin-top: 0px;  margin-left: 0px; margin-right: 0px;margin-bottom: 0px; background-color: black; padding:0px;
+width:100%;}
+
+#aussen
+{padding:0px;margin-top: 0px; margin-left: 0px; margin-right: 0px;margin-bottom: 0px;
+
+}
+
+h2{  font-family: arial, helvetica, tahoma ,verdana, sans-serif;color:#517188;
+margin-bottom:10px;letter-spacing:2px;font-size: 16pt;
+border-bottom:dashed 0px #000;
+padding-bottom:4px;font-style:italic;
+}
+#hpname {letter-spacing:-1px;font-size:18px;
+font-family: arial, helvetica, verdana, tahoma, sans-serif;  color:#668EA2;
+;width:700px;padding-left:0px;padding-right:0px;
+border-top:solid 0px #666666;padding:0px;}
+
+.trenntext {color:#205798;font-weight:bold;font-size:18px;font-family:georgia,verdana}
+.strich2 {color:#FF9B21}
+
+
+
+.imgstyle {float:left;border:solid 0px #b6b6b6;margin-left:0px;margin-top:20px;margin-bottom:20px;margin-right:20px}
+
+.imgstyle2 {float:right;border:solid 0px #b6b6b6;margin-left:20px;margin-top:20px;margin-bottom:20px;margin-right:0px}
+
+
+
+#top1 {
+height:158px;
+vertical-align:middle;
+text-align:center;
+color:#DEEDE4;
+background-color: #000;
+width:100%;
+
+}
+
+#top2 {
+height:83px;
+vertical-align:middle;
+color:#b6b6b6;
+font-size:14px;
+background-color: #000;
+}
+
+
+#main_top{background-color: #000;
+}
+
+
+#main_in{  height:800px;
+background-color:#fff;
+}
+
+#main_in2{height:100%;width:90%;padding-left:50px;padding-right:50px;
+background-color:#fff;
+}
+
+#inbox { text-align:justify;padding-top:60px;padding-bottom:90px;
+font-size: 12pt;line-height: 15pt;
+vertical-align:top;
+font-family: arial, helvetica, tahoma ,verdana, sans-serif;
+color:#000;
+width:100%;
+height:1000px;
+ background-color:#;}
+
+/* nicht enthalten */
+#navbox {color:#fff;font-size: 15px;line-height: 19px;
+vertical-align:top;
+font-family: arial, helvetica, tahoma ,verdana, sans-serif; padding-left: 0px;padding-right:0px;padding-top: 0px;
+background-color:#;
+border-right:solid 1px #fff;
+border-left:solid 0px #fff;
+width:120px;
+vertical-align:top;
+text-align:center;}
+/* ende nicht enthalten */
+
+#fussb {
+font-family: arial, helvetica, tahoma ,verdana, sans-serif;
+font-size:12px;
+ color: #FF8A00;
+height:200px;
+text-align:center;
+vertical-align:middle;
+letter-spacing:6px;
+ background-color:#000;
+}
+
+/* allgemeine links im text */
+
+a:link, a:visited, a:active{ font-size: 12pt;line-height: 15pt;
+font-family: arial, helvetica, tahoma ,verdana, sans-serif;color:#205798      ;text-decoration:underline;background-color:#;}
+
+a:hover{ 
+color:#FF9F00;text-decoration:none}
+
+/* scrolleiste internet explorer ab vers.5.5 */
+
+body
+{scrollbar-arrow-color: #517188; scrollbar-base-color: #fff;
+scrollbar-highlight-color : #517188; scrollbar-shadow-color : #fff;
+SCROLLBAR-TRACK-COLOR: #fff;}
