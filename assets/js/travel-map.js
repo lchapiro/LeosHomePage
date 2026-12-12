@@ -1,11 +1,10 @@
 $(function () {
             var $world = $(".world");
-            if (!window.Raphael || !$.fn.mousewheel || !$.fn.mapael ||
+            if (!window.Raphael || !$.fn.mapael ||
                 !$.mapael || !$.mapael.maps || !$.mapael.maps.world_countries) {
                 var mapError = "The interactive map could not load. Please check that JavaScript and the map resources are available. / Die interaktive Karte konnte nicht geladen werden.";
                 console.error("Travel map dependencies are missing.", {
                     raphael: !!window.Raphael,
-                    mousewheel: !!$.fn.mousewheel,
                     mapael: !!$.fn.mapael,
                     worldMap: !!($.mapael && $.mapael.maps && $.mapael.maps.world_countries)
                 });
@@ -211,7 +210,7 @@ $(function () {
                 
             };
 
-            // Mapael initialisation
+            // Mapael initialisation. Mousewheel is optional because map zoom is disabled.
             try {
                 $world.mapael({
                 map: {
