@@ -12,6 +12,11 @@
   <link rel="stylesheet" href="assets/css/editorial.css">
   <link rel="icon" type="image/png" href="images/duDE.png">
   <script src="assets/js/language.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/raphael/2.3.0/raphael.min.js" defer></script>
+  <script src="js/jquery.mapael.min.js" defer></script>
+  <script src="js/maps/world_countries.min.js" defer></script>
+  <script src="assets/js/travel-map.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -89,6 +94,50 @@
       </div>
     </section>
 
+
+    <section class="section archive-section" id="all-journeys">
+      <div class="section-head">
+        <div><div class="section-kicker" data-i18n="archiveKicker">The travel archive</div><h2 data-i18n="archiveTitle">More places to explore</h2></div>
+        <p class="section-intro" data-i18n="archiveIntro">Browse the full collection of destination pages and travel reports.</p>
+      </div>
+      <div class="archive-links">
+        <a href="MeinSchiff4.html">Mein Schiff 4<span aria-hidden="true">↗</span></a>
+        <a href="malediven.html">Malediven<span aria-hidden="true">↗</span></a>
+        <a href="potugal.html">Portugal<span aria-hidden="true">↗</span></a>
+        <a href="AIDAstella.html">AIDAstella · Südostasien<span aria-hidden="true">↗</span></a>
+        <a href="AIDAbella.html">AIDAbella · Asien<span aria-hidden="true">↗</span></a>
+        <a href="AIDAdiva.html">AIDAdiva · Karibik<span aria-hidden="true">↗</span></a>
+        <a href="albelli.html">Reisealbum<span aria-hidden="true">↗</span></a>
+        <a href="bali.html">Bali<span aria-hidden="true">↗</span></a>
+        <a href="cyprus.html">Zypern<span aria-hidden="true">↗</span></a>
+        <a href="egypt.html">Ägypten<span aria-hidden="true">↗</span></a>
+        <a href="england.html">England<span aria-hidden="true">↗</span></a>
+        <a href="france.html">Frankreich<span aria-hidden="true">↗</span></a>
+        <a href="germany.html">Deutschland<span aria-hidden="true">↗</span></a>
+        <a href="holland.html">Holland<span aria-hidden="true">↗</span></a>
+        <a href="italy.html">Italien<span aria-hidden="true">↗</span></a>
+        <a href="kiew.html">Kiew<span aria-hidden="true">↗</span></a>
+        <a href="letonia.html">Lettland<span aria-hidden="true">↗</span></a>
+        <a href="marocco.html">Marokko<span aria-hidden="true">↗</span></a>
+        <a href="mauritius.html">Mauritius<span aria-hidden="true">↗</span></a>
+        <a href="meteora.html">Meteora<span aria-hidden="true">↗</span></a>
+        <a href="mexico.html">Mexiko<span aria-hidden="true">↗</span></a>
+        <a href="norw.html">Norwegen<span aria-hidden="true">↗</span></a>
+        <a href="polen.html">Polen<span aria-hidden="true">↗</span></a>
+        <a href="sansibar.html">Sansibar<span aria-hidden="true">↗</span></a>
+        <a href="spain.html">Spanien<span aria-hidden="true">↗</span></a>
+        <a href="thailand.html">Thailand<span aria-hidden="true">↗</span></a>
+        <a href="usa.html">USA<span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+    <section class="section map-section" id="map">
+      <div class="section-head">
+        <div><div class="section-kicker" data-i18n="mapKicker">Everywhere leaves a trace</div><h2 data-i18n="mapTitle">Places on the map</h2></div>
+        <p class="section-intro" data-i18n="mapIntro">Select a highlighted country to open its travel story. Hover or tap to see the destination.</p>
+      </div>
+      <div class="world" aria-label="Interactive map of visited countries"><div class="map"></div></div>
+    </section>
+
     <section class="cruise-band" id="cruises">
       <div class="cruise-image"><img src="images/MeinSchiff4/AbuDhabi01.jpg" alt="A view from the Mein Schiff cruise journey" loading="lazy"></div>
       <div class="cruise-content">
@@ -105,6 +154,13 @@
         <div class="section-kicker" data-i18n="aboutKicker">A note from Leo</div>
         <h2 data-i18n="aboutTitle">Curious by nature. At home out there.</h2>
         <p data-i18n="aboutCopy">Welcome to my homepage. This is where I collect the places I've been lucky enough to visit — from weekend discoveries to long journeys across oceans. The photographs and travel reports are personal memories, shared in the hope that they might inspire your next adventure.</p>
+
+        <div class="about-programming">
+          <div class="section-kicker" data-i18n="programmingKicker">Beyond the journeys</div>
+          <h3 data-i18n="programmingTitle">A passion for programming</h3>
+          <p data-i18n="programmingCopy">I also enjoy building software and exploring technology. Visit my programming page to discover certificates, professional badges and more.</p>
+          <a class="text-link" href="dude.html"><span data-i18n="programmingLink">Explore my programming profile</span> ↗</a>
+        </div>
       </div>
     </section>
   </main>
