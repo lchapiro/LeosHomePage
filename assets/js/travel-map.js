@@ -279,6 +279,9 @@ $(function () {
                         ]
                     },
                     plot: {
+                        // The plot legend is disabled; use the existing map element as its required container.
+                        // This avoids a hard dependency on a separate .plotLegend node in older local copies.
+                        cssClass: "map",
                         display: false,
                         title: "City population",
                         marginBottom: 6,
