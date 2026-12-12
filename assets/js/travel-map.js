@@ -1,4 +1,18 @@
 $(function () {
+            var $world = $(".world");
+            if (!window.Raphael || !$.fn.mousewheel || !$.fn.mapael ||
+                !$.mapael || !$.mapael.maps || !$.mapael.maps.world_countries) {
+                var mapError = "The interactive map could not load. Please check that JavaScript and the map resources are available. / Die interaktive Karte konnte nicht geladen werden.";
+                console.error("Travel map dependencies are missing.", {
+                    raphael: !!window.Raphael,
+                    mousewheel: !!$.fn.mousewheel,
+                    mapael: !!$.fn.mapael,
+                    worldMap: !!($.mapael && $.mapael.maps && $.mapael.maps.world_countries)
+                });
+                $world.append($("<p>", { "class": "map-load-error", text: mapError }));
+                return;
+            }
+
             var data = {    
                 "2009": {
                     "areas": {
@@ -198,8 +212,8 @@ $(function () {
             };
 
             // Mapael initialisation
-            $world = $(".world");
-            $world.mapael({
+            try {
+                $world.mapael({
                 map: {
                     name: "world_countries",
                     defaultArea: {
@@ -318,5 +332,12 @@ $(function () {
                 },
                 plots: $.extend(true, {}, data[2009]['plots'], plots),
                 areas: data[2009]['areas']
-            });
+                });
+            } catch (error) {
+                console.error('Travel map initialization failed:', error);
+                $world.append($('<p>', {
+                    'class': 'map-load-error',
+                    text: 'The interactive map could not be initialized. / Die interaktive Karte konnte nicht initialisiert werden.'
+                }));
+            }
         });
