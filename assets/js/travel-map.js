@@ -29,10 +29,10 @@ $(function () {
                             "href": "spain.html",
                             "tooltip": {"content": "<span style=\"font-weight:bold;\">Spanien<br>Teneriffa / Barcelona</span>" }
                         },
-						"TR": {
+						"LV": {
                             "value": 100000000000,
                             "href": "letonia.html",
-                            "tooltip": {"content": "<span style=\"font-weight:bold;\">Türkei<br>Letonia</span>" }
+                            "tooltip": {"content": "<span style=\"font-weight:bold;\">Lettland</span>" }
                         },
 						"ID": {
                             "value": 100000000000,
